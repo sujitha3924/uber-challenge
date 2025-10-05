@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+.env
+
+# Models and data
+models/
+data/
+*.pkl
+*.csv
+*.xlsx
+
+# VSCode
+.vscode/
+
+# Streamlit cache
+.streamlit/
